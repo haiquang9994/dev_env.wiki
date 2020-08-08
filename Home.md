@@ -21,3 +21,6 @@
 
 ## Tools
 [Deployer](https://github.com/haiquang9994/dev_env/wiki/Deployer)
+
+## PHP
+[PHP fastcgi_params](https://github.com/haiquang9994/dev_env/wiki/PHP-fastcgi_params)
