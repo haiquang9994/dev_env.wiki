@@ -12,3 +12,7 @@
 [Dev Server for Mac](https://github.com/haiquang9994/dev_env/wiki/Dev-Server-for-Mac)
 
 [Mac bashrc bash_profile](https://github.com/haiquang9994/dev_env/wiki/Mac-bashrc---bash_profile)
+
+
+## Ubuntu Server
+[Ubuntu certbot auto ssl `https`](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-certbot-auto)
