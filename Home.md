@@ -17,6 +17,8 @@
 ## Ubuntu
 [Ubuntu certbot auto ssl `https`](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-certbot-auto)
 
+[Ubuntu bashrc bash_profile](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-bashrc---bash_profile)
+
 [Ubuntu dnsmasq with network manager](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-dnsmasq-with-network-manager)
 
 ## Tools
