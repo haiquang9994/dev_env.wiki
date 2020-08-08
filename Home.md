@@ -3,7 +3,7 @@
 ## Windows
 [Windows Nginx Config](https://github.com/haiquang9994/dev_env/wiki/Windows-nginx-config)
 
-[SSH Agent](https://github.com/haiquang9994/dev_env/wiki/SSH-Agent)
+[Windows SSH Agent](https://github.com/haiquang9994/dev_env/wiki/Windows-SSH-Agent)
 
 [Windows wsl.conf](https://github.com/haiquang9994/dev_env/wiki/Windows-wsl.conf)
 
