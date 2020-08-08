@@ -15,6 +15,8 @@
 
 
 ## Ubuntu
+[Ubuntu Dev Server](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-Dev-Server)
+
 [Ubuntu certbot auto ssl `https`](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-certbot-auto)
 
 [Ubuntu bashrc bash_profile](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-bashrc---bash_profile)
