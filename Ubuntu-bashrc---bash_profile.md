@@ -11,7 +11,8 @@ else
 fi
 
 alias e="exit"
-alias gits="git status"
+alias gs="git status"
+alias gd="git diff"
 alias gpl="git pull"
 alias gps="git push"
 alias gpp="gpl && gps"
