@@ -1,8 +1,7 @@
 # Install
 ```
-wget https://dl.eff.org/certbot-auto &&
-chmod a+x ./certbot-auto
-mv ./certbot-auto /usr/local/bin/certbot-auto
+sudo wget https://dl.eff.org/certbot-auto -O /usr/sbin/certbot-auto
+sudo chmod a+x /usr/sbin/certbot-auto
 ```
 
 # Create a ssl
@@ -17,7 +16,15 @@ certbot-auto --nginx -d example.com
 certbot-auto renew && service nginx reload
 ```
 
+# Script renew `file /root/renew_ssl`
+```
+sudo /usr/sbin/certbot-auto renew
+sudo service nginx reload
+echo $(date +'%H:%M %m/%d/%Y')
+echo - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+```
+
 # Crontab `At minute 0 past every 6th hour.`
 ```
-0 */6 * * * certbot-auto renew >> ~/log/ssl-renew.log && service nginx reload
+0 */6 * * * /root/renew_ssl
 ```
