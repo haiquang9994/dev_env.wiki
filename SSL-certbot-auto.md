@@ -19,5 +19,5 @@ certbot-auto renew && service nginx reload
 
 # Crontab `At minute 0 past every 6th hour.`
 ```
-0 */6 * * * certbot-auto renew >> ~/log/ssl-renew.log && service nginx reload >> ~/log/ssl-renew.log
+0 */6 * * * certbot-auto renew >> ~/log/ssl-renew.log && service nginx reload
 ```
