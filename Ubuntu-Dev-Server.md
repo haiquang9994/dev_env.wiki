@@ -16,9 +16,9 @@ sudo apt install nginx
 ### mysql
 ```
 wget https://dev.mysql.com/get/mysql-apt-config_0.8.15-1_all.deb &&
-sudo apt install ./mysql-apt-config_0.8.14-1_all.deb &&
+sudo apt install ./mysql-apt-config_0.8.15-1_all.deb &&
 sudo apt update &&
-rm ./mysql-apt-config_0.8.14-1_all.deb &&
+rm ./mysql-apt-config_0.8.15-1_all.deb &&
 sudo apt install mysql-server -y
 ```
 ---
