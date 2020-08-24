@@ -15,7 +15,7 @@ sudo chmod a+x /usr/sbin/certbot-auto
 -----
 ### Add
 ```
-sudo certbot-auto --nginx -d [domain1.com] [sub.domain2.com]
+sudo certbot-auto --nginx -d www.example.com
 ```
 
 -----
