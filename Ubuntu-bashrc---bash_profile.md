@@ -11,7 +11,6 @@ else
 fi
 
 LS_COLORS=$LS_COLORS:'di=0;36:'
-PATH="$PATH:/home/light/tools"
 
 alias e="exit"
 alias gs="git status"
