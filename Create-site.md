@@ -4,7 +4,7 @@
 USERNAME="$1"
 DOMAIN="$2"
 
-MESSAGE="create_site.sh [username] [domain] [is_php] [doc_root]"
+MESSAGE="Try with parameters [username] [domain] [is_php] [doc_root]"
 
 HOME_PATH="/home"
 # HOME_PATH="/Users"
