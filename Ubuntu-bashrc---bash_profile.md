@@ -1,5 +1,5 @@
 ### bashrc
-```
+```bash
 parse_git_branch() {
    git branch 2> /dev/null | sed -e "/^[^*]/d" -e "s/* \(.*\)/ (\1)/"
 }
@@ -9,6 +9,9 @@ if [ -x /usr/bin/tput ] && tput setaf 1 >&/dev/null; then
 else
     PS1="${debian_chroot:+($debian_chroot)}\u@\h:\w\$ "
 fi
+
+LS_COLORS=$LS_COLORS:'di=0;36:'
+PATH="$PATH:/home/light/tools"
 
 alias e="exit"
 alias gs="git status"
