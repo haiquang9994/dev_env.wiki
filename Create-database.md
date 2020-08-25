@@ -14,4 +14,7 @@ mysql -e "CREATE DATABASE $DATABASE CHARACTER SET utf8mb4 COLLATE utf8mb4_unicod
 if [ ! "$USERNAME" = "" ]; then
     mysql -e "GRANT ALL PRIVILEGES ON $DATABASE.* TO '$USERNAME'@'localhost';"
 fi
+
+# Done
+echo "Done !"
 ```
