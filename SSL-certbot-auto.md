@@ -15,5 +15,5 @@ certbot --nginx -d example.com
 crontab -e
 ```
 ```crontab
-0 */6 * * * certbot -q renew
+0 */6 * * * sudo /usr/bin/certbot -q renew
 ```
