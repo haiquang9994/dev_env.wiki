@@ -7,16 +7,32 @@ db.createUser({
     pwd: "1234",
     roles: [
         {
-	    "role" : "userAdminAnyDatabase",
-	    "db" : "admin"
+            "role" : "userAdminAnyDatabase",
+            "db" : "admin"
         },
         {
-	    "role" : "dbAdminAnyDatabase",
-	    "db" : "admin"
+            "role" : "dbAdminAnyDatabase",
+            "db" : "admin"
         },
         {
-	    "role" : "readWriteAnyDatabase",
-	    "db" : "admin"
+            "role" : "readWriteAnyDatabase",
+            "db" : "admin"
+        }
+    ]
+})
+```
+
+### Create normal user
+```
+use admin
+
+db.createUser({
+    user: "web",
+    pwd: "1234",
+    roles: [
+        {
+            "role" : "readWrite",
+            "db" : "db_name"
         }
     ]
 })
