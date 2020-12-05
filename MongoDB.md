@@ -38,6 +38,18 @@ db.createUser({
 })
 ```
 
+###
+```
+use admin
+
+db.grantRolesToUser("web", [
+    {
+        "role": "readWrite",
+        "db": "db_name"
+    }
+])
+```
+
 ### Enable authentication `/etc/mongod.conf`
 ```
 vim /etc/mongod.conf
