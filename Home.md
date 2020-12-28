@@ -21,6 +21,8 @@
 
 [Ubuntu dnsmasq with network manager](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-dnsmasq-with-network-manager)
 
+[Create swap for Ubuntu 20.04](https://github.com/haiquang9994/dev_env/wiki/create-swap-for-Ubuntu-20.04)
+
 ## Tools
 [Deployer](https://github.com/haiquang9994/dev_env/wiki/Deployer)
 
