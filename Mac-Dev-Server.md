@@ -37,6 +37,13 @@ fastcgi_pass 127.0.0.1:9000;
 ```
 include /Users/light/Developer/vhosts/*.conf;
 ```
+
+#### Bug upload image 500 /usr/local/etc/nginx/nginx.conf
+```
+client_max_body_size 100M;
+client_body_temp_path /Users/light/Developer/tmp;
+include /Users/light/Developer/vhosts/*.conf;
+```
 ---
 
 # Install PHP@7.3
