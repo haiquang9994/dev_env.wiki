@@ -41,3 +41,6 @@
 
 ## MongoDB
 [MongoDB](https://github.com/haiquang9994/dev_env/wiki/MongoDB)
+
+## Nginx
+[Fix Bug nginx upload image return status code 500](https://github.com/haiquang9994/dev_env/wiki/Fix-Bug-nginx-upload-image-return-status-code-500)
