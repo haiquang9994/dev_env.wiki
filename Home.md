@@ -7,12 +7,14 @@
 
 [Windows wsl.conf](https://github.com/haiquang9994/dev_env/wiki/Windows-wsl.conf)
 
+---
 
 ## Mac
 [Mac Dev Server](https://github.com/haiquang9994/dev_env/wiki/Mac-Dev-Server)
 
 [Mac bashrc bash_profile](https://github.com/haiquang9994/dev_env/wiki/Mac-bashrc---bash_profile)
 
+---
 
 ## Ubuntu
 [Ubuntu Dev Server](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-Dev-Server)
@@ -22,6 +24,8 @@
 [Ubuntu dnsmasq with network manager](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-dnsmasq-with-network-manager)
 
 [Create swap for Ubuntu 20.04](https://github.com/haiquang9994/dev_env/wiki/create-swap-for-Ubuntu-20.04)
+
+---
 
 ## Tools
 [Deployer](https://github.com/haiquang9994/dev_env/wiki/Deployer)
@@ -34,16 +38,24 @@
 
 [Create database](https://github.com/haiquang9994/dev_env/wiki/Create-database)
 
+---
+
 ## PHP
 [PHP fastcgi_params](https://github.com/haiquang9994/dev_env/wiki/PHP-fastcgi_params)
 
 [PHP fastcgi_pass](https://github.com/haiquang9994/dev_env/wiki/PHP-fastcgi_pass)
 
+---
+
 ## MongoDB
 [MongoDB](https://github.com/haiquang9994/dev_env/wiki/MongoDB)
 
+---
+
 ## Nginx
 [Fix Bug nginx upload image return status code 500](https://github.com/haiquang9994/dev_env/wiki/Fix-Bug-nginx-upload-image-return-status-code-500)
+
+---
 
 ## *
 [Fix bug connect ssh tunnel DBeaver](https://github.com/haiquang9994/dev_env/wiki/Fix-bug-connect-ssh-tunnel-DBeaver)
