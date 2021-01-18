@@ -1,3 +1,4 @@
+Thêm đoạn code này vào file nginx.conf
 ```
 client_max_body_size 100M;
 client_body_temp_path /usr/local/etc/nginx/tmp;
