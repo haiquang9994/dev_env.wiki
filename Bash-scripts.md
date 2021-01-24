@@ -1,4 +1,4 @@
-## dumpdb
+## (dumpdb) mysqldump database from server
 ```
 #!/bin/bash
 
