@@ -25,6 +25,7 @@
 
 [Create swap for Ubuntu 20.04](https://github.com/haiquang9994/dev_env/wiki/create-swap-for-Ubuntu-20.04)
 
+[Bash scripts](https://github.com/haiquang9994/dev_env/wiki/Bash-scripts)
 ---
 
 ## Tools
