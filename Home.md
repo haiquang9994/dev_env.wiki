@@ -7,8 +7,6 @@
 
 [Windows wsl.conf](https://github.com/haiquang9994/dev_env/wiki/Windows-wsl.conf)
 
-[Windows mkcert](https://github.com/haiquang9994/dev_env/wiki/Windows-mkcert)
-
 ---
 
 ## Mac
@@ -41,6 +39,8 @@
 [Create site](https://github.com/haiquang9994/dev_env/wiki/Create-site)
 
 [Create database](https://github.com/haiquang9994/dev_env/wiki/Create-database)
+
+[Localhost mkcert](https://github.com/haiquang9994/dev_env/wiki/Localhost-mkcert)
 
 ---
 
