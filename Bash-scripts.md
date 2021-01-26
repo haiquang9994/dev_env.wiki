@@ -1,5 +1,5 @@
 ## (dumpdb) mysqldump database from server
-```
+```bash
 #!/bin/bash
 
 SSH_HOST=$1
