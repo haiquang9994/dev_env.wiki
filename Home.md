@@ -42,6 +42,8 @@
 
 [Localhost mkcert - Run web server with https](https://github.com/haiquang9994/dev_env/wiki/Localhost-mkcert---Run-web-server-with-https)
 
+[Dump and restore database](https://github.com/haiquang9994/dev_env/wiki/Dump-and-restore-database)
+
 ---
 
 ## PHP
