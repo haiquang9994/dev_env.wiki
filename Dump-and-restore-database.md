@@ -11,7 +11,7 @@ else
     time=$(date '+%Y%m%d%H%M%S');
     if [[ "$SSH_HOST" == 'localhost' || "$SSH_HOST" == '127.0.0.1' ]]
     then
-        mysqldump $DB_NAME > ~/Desktop/${DB_NAME}_${time}.sql
+        mysqldump $DB_NAME > ~/Desktop/${DB_NAME}_local_${time}.sql
     else
         ssh $SSH_HOST "mysqldump $DB_NAME" > ~/Desktop/${DB_NAME}_${time}.sql
     fi
