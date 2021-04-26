@@ -77,10 +77,10 @@ brew services start mysql@5.7
 
 # Install dnsmasq
 ```bash
-brew install dnsmasq
-echo 'address=/.lc/127.0.0.1' >> /usr/local/etc/dnsmasq.conf
-echo 'port=53' >> /usr/local/etc/dnsmasq.conf
-sudo mkdir -v /etc/resolver
-sudo bash -c 'echo "nameserver 127.0.0.1" > /etc/resolver/lc'
+brew install dnsmasq &&
+echo 'address=/.lc/127.0.0.1' >> /usr/local/etc/dnsmasq.conf &&
+echo 'port=53' >> /usr/local/etc/dnsmasq.conf &&
+sudo mkdir -v /etc/resolver &&
+sudo bash -c 'echo "nameserver 127.0.0.1" > /etc/resolver/lc' &&
 sudo brew services start dnsmasq
 ```
