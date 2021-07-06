@@ -27,6 +27,7 @@
 
 [Bash scripts](https://github.com/haiquang9994/dev_env/wiki/Bash-scripts)
 
+[Ubuntu Partition](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-Partition)
 ---
 
 ## Tools
