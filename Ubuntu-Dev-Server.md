@@ -21,6 +21,20 @@ sudo apt update &&
 rm ./mysql-apt-config_0.8.15-1_all.deb &&
 sudo apt install mysql-server -y
 ```
+
+#### mysql 5.7 for ubuntu 20.04
+```
+wget https://dev.mysql.com/get/mysql-apt-config_0.8.12-1_all.deb
+```
+```
+dpkg -i mysql-apt-config_0.8.12-1_all.deb
+```
+```
+apt-cache policy mysql-server
+```
+```
+apt install -f mysql-client=5.7* mysql-community-server=5.7* mysql-server=5.7*
+```
 ---
 ### php_extension
 
@@ -131,6 +145,18 @@ sudo apt install redis-server
 ```
 ---
 ### nodejs via package
+
+##### nodejs 14
+```bash
+# Using Ubuntu
+curl -fsSL https://deb.nodesource.com/setup_14.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+# Using Debian, as root
+curl -fsSL https://deb.nodesource.com/setup_14.x | bash -
+apt-get install -y nodejs
+
+```
 
 ##### nodejs 13
 ```
