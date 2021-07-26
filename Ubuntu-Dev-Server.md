@@ -135,8 +135,7 @@ sudo sed -i 's/include \/etc\/nginx\/sites-enabled\/\*\;/include \/etc\/nginx\/s
 php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');" &&
 php composer-setup.php &&
 sudo mv composer.phar /usr/local/bin/composer &&
-php -r "unlink('composer-setup.php');" &&
-composer global require hirak/prestissimo -vvv --prefer-dist
+php -r "unlink('composer-setup.php');"
 ```
 ---
 ### redis-server
