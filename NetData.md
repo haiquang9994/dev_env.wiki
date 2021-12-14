@@ -16,7 +16,7 @@ htpasswd /etc/apache2/.htpasswd admin
 ```nginx
 server {
 	listen 80;
-	server_name netdata.phuongnamdigital.com;
+	server_name netdata.domain.com;
 	location / {
 		auth_basic "Administrator's Area";
 		auth_basic_user_file /etc/apache2/.htpasswd;
