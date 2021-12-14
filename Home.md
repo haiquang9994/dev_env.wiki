@@ -1,4 +1,4 @@
-### Welcome to the dev_env wiki!
+## Welcome to the dev_env wiki!
 
 ## Windows
 [Windows Nginx Config](https://github.com/haiquang9994/dev_env/wiki/Windows-nginx-config)
