@@ -89,15 +89,13 @@ sudo ln -s /etc/php/7.3/mods-available/mongodb.ini /etc/php/7.3/fpm/conf.d/20-mo
 ##### php7.4 ::: 20190902
 ```
 sudo pecl -d php_suffix=7.4 install -f redis &&
-sudo mv /usr/lib/php/20190902/redis.so /usr/lib/php/20190902/php74redis.so &&
-echo extension=php74redis.so | sudo tee /etc/php/7.4/mods-available/redis.ini &&
+echo extension=redis.so | sudo tee /etc/php/7.4/mods-available/redis.ini &&
 sudo ln -s /etc/php/7.4/mods-available/redis.ini /etc/php/7.4/cli/conf.d/20-redis.ini &&
 sudo ln -s /etc/php/7.4/mods-available/redis.ini /etc/php/7.4/fpm/conf.d/20-redis.ini
 ```
 ```
 sudo pecl -d php_suffix=7.4 install -f mongodb &&
-sudo mv /usr/lib/php/20190902/mongodb.so /usr/lib/php/20190902/php74mongodb.so &&
-echo extension=php74mongodb.so | sudo tee /etc/php/7.4/mods-available/mongodb.ini &&
+echo extension=mongodb.so | sudo tee /etc/php/7.4/mods-available/mongodb.ini &&
 sudo ln -s /etc/php/7.4/mods-available/mongodb.ini /etc/php/7.4/cli/conf.d/20-mongodb.ini &&
 sudo ln -s /etc/php/7.4/mods-available/mongodb.ini /etc/php/7.4/fpm/conf.d/20-mongodb.ini
 ```
