@@ -1,3 +1,5 @@
+Copy vào file `~/.bash_profile`
+
 ```
 # Start SSH Agent
 #----------------------------
