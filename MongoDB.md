@@ -78,6 +78,10 @@ replication:
 ```
 rs.initiate()
 ```
+##### Change connection string
+```
+?replicaSet=rs0
+```
 ### BindIP to connect Cluster Replica Set
 ##### Check ip
 ```
