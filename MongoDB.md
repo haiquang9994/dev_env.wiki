@@ -51,3 +51,20 @@ vim /etc/mongod.conf
 security:
   authorization: "enabled"
 ```
+
+### Enable transaction (replSet)
+#### Generate keyfile
+```bash
+openssl rand -base64 756 > /etc/mongodb.keyfile
+```
+```bash
+chmod 0400 /etc/mongodb.keyfile
+chown mongodb:mongodb /etc/mongodb.keyfile
+```
+```
+vim /etc/mongod.conf
+```
+```
+security:
+  keyFile: /etc/mongodb.keyfile
+```
