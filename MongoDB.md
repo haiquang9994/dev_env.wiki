@@ -42,11 +42,11 @@ db.grantRolesToUser("web", [
 ])
 ```
 
-### Enable authentication `/etc/mongod.conf`
+### Enable authentication
+##### Edit mongod.conf
 ```
 vim /etc/mongod.conf
 ```
-
 ```
 security:
   authorization: "enabled"
