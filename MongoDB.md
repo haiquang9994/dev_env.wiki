@@ -52,19 +52,45 @@ security:
   authorization: "enabled"
 ```
 
-### Enable transaction (replSet)
-#### Generate keyfile
+### Enable transaction (Cluster Replica Set)
+##### Generate keyfile
 ```bash
 openssl rand -base64 756 > /etc/mongodb.keyfile
 ```
 ```bash
 chmod 0400 /etc/mongodb.keyfile
+```
+```bash
 chown mongodb:mongodb /etc/mongodb.keyfile
 ```
+##### Edit mongod.conf
 ```
 vim /etc/mongod.conf
 ```
 ```
 security:
   keyFile: /etc/mongodb.keyfile
+
+replication:
+  replSetName: rs0
+```
+##### Initiate replSet
+```
+rs.initiate()
+```
+### BindIP to connect Cluster Replica Set
+##### Check ip
+```
+ip addr show
+```
+
+##### Edit mongod.conf
+Example: xxx.xxx.xxx.xxx is ip of host
+```
+vim /etc/mongod.conf
+```
+```
+net:
+  port: 27017
+  bindIp: 127.0.0.1,xxx.xxx.xxx.xxx
 ```
