@@ -27,7 +27,17 @@ sudo apt install mysql-server -y
 wget https://dev.mysql.com/get/mysql-apt-config_0.8.12-1_all.deb
 ```
 ```
-dpkg -i mysql-apt-config_0.8.12-1_all.deb
+sudo dpkg -i mysql-apt-config_0.8.12-1_all.deb
+```
+```
+sudo apt update
+```
+If you encounter the "signature couldn't be verified" error like this :
+```
+The following signatures couldn't be verified because the public key is not available: NO_PUBKEY 467B942D3A79BD29
+```
+```
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 467B942D3A79BD29
 ```
 ```
 apt-cache policy mysql-server
