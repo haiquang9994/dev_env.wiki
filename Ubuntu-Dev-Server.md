@@ -43,7 +43,7 @@ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 467B942D3A79BD29
 apt-cache policy mysql-server
 ```
 ```
-apt install -f mysql-client=5.7* mysql-community-server=5.7* mysql-server=5.7*
+sudo apt install -f mysql-client=5.7* mysql-community-server=5.7* mysql-server=5.7*
 ```
 ---
 ### php_extension
