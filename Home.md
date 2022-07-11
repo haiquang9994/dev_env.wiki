@@ -7,6 +7,8 @@
 
 [Windows wsl.conf](https://github.com/haiquang9994/dev_env/wiki/Windows-wsl.conf)
 
+[Rsync2 for windows](https://github.com/haiquang9994/dev_env/wiki/Rsync2-for-windows)
+
 ---
 
 ## Mac
