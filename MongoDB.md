@@ -98,3 +98,5 @@ net:
   port: 27017
   bindIp: 127.0.0.1,xxx.xxx.xxx.xxx
 ```
+
+[Change hostname replSet](https://www.mongodb.com/docs/manual/tutorial/change-hostnames-in-a-replica-set/#change-hostnames-while-maintaining-replica-set-availability)
