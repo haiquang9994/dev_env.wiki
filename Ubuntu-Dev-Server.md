@@ -26,6 +26,7 @@ sudo apt install mysql-server -y
 ```
 wget https://dev.mysql.com/get/mysql-apt-config_0.8.12-1_all.deb
 ```
+Khi cài đặt mysql-apt-config, chọn Ubuntu Bionic
 ```
 sudo dpkg -i mysql-apt-config_0.8.12-1_all.deb
 ```
