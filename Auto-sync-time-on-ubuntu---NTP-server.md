@@ -40,4 +40,4 @@ ufw status
 date
 ```
 
-Note: Original URL: https://linuxways.net/ubuntu/how-to-configure-an-ntp-server-on-ubuntu-20-04-lts-and-sync-a-clock/
+Original URL: https://linuxways.net/ubuntu/how-to-configure-an-ntp-server-on-ubuntu-20-04-lts-and-sync-a-clock/
