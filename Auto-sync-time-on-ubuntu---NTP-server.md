@@ -1,6 +1,6 @@
 ### Installing NTP on host server
 ```
-apt install ntp
+sudo apt install ntp
 ```
 
 Check ntp
@@ -10,7 +10,7 @@ sntp --version
 
 ### Configure NTP server
 ```
-vim /etc/ntp.conf
+sudo vim /etc/ntp.conf
 ```
 After install ntp, default config like
 ```
@@ -24,15 +24,15 @@ pool 3.ubuntu.pool.ntp.org iburst
 
 ### Restart NTP service
 ```
-service ntp restart
+sudo service ntp restart
 ```
 
 ### Allow NTP in firewall
 ```
-ufw allow ntp
+sudo ufw allow ntp
 ```
 ```
-ufw status
+sudo ufw status
 ```
 
 ### Test time
