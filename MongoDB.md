@@ -46,8 +46,8 @@ db.grantRolesToUser("web", [
 ```
 db.revokeRolesFromUser("web", [
     {
-        role: "readWrite",
-        db: "db_name"
+        "role": "readWrite",
+        "db": "db_name"
     }
 ])
 ```
