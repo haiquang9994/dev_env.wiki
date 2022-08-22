@@ -30,7 +30,7 @@ db.createUser({
 })
 ```
 
-###
+### Grant roles
 ```
 use admin
 
@@ -38,6 +38,16 @@ db.grantRolesToUser("web", [
     {
         "role": "readWrite",
         "db": "db_name"
+    }
+])
+```
+
+### Revoke roles
+```
+db.revokeRolesFromUser("web", [
+    {
+        role: "readWrite",
+        db: "db_name"
     }
 ])
 ```
