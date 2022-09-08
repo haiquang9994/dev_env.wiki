@@ -35,6 +35,11 @@ db.createUser({
 db.changeUserPassword("web", "1234")
 ```
 
+### Drop user
+```
+db.dropUser("web", {w: "majority", wtimeout: 5000})
+```
+
 ### Grant roles
 ```
 use admin
