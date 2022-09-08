@@ -30,6 +30,11 @@ db.createUser({
 })
 ```
 
+### Change password
+```
+db.changeUserPassword("web", "1234")
+```
+
 ### Grant roles
 ```
 use admin
