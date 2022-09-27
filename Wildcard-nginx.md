@@ -1,4 +1,4 @@
-# *.domain.com
+### *.domain.com
 
 ```nginx
 server {
@@ -6,14 +6,14 @@ server {
 }
 ```
 
-# Regex subdomain
+### Regex subdomain
 ```nginx
 server {
     server_name ~^([^\.]+)\.domain\.com$;
 }
 ```
 
-# Regex subdomain and variables
+### Regex subdomain and variables
 ```nginx
 server {
     server_name ~^(?<subdomain>[^\.]+)\.domain\.com$;
