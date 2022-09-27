@@ -17,5 +17,7 @@ server {
 ```nginx
 server {
     server_name ~^(?<subdomain>[^\.]+)\.domain\.com$;
+
+    # $subdomain
 }
 ```
