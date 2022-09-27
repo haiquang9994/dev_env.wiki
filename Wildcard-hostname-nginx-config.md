@@ -1,4 +1,4 @@
-### *.domain.com
+### Wildcard config
 
 ```nginx
 server {
