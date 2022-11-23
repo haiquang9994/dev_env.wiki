@@ -11,6 +11,10 @@ git clone https://github.com/getsentry/onpremise.git
 git checkout 9.1.2
 ```
 
+```
+git clone --depth 1 --branch 9.1.2 https://github.com/getsentry/self-hosted.git
+```
+
 ## Telegram Plugin
 ```
 vim requirements.txt
