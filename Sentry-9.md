@@ -11,6 +11,15 @@ git clone https://github.com/getsentry/onpremise.git
 git checkout 9.1.2
 ```
 
+## Telegram Plugin
+```
+vim requirements.txt
+```
+```
+# Add plugins here
+sentry-telegram
+```
+
 ## Create script.sh
 ```
 vim script.sh
