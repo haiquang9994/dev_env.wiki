@@ -129,3 +129,14 @@ docker exec -it sentry-web bash
 ```
 sentry createuser --superuser
 ```
+
+## Install Telegram Plugn
+```
+docker exec -it sentry-web bash
+```
+```
+pip install sentry-telegram
+```
+```
+docker restart sentry-web
+```
