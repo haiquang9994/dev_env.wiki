@@ -139,7 +139,7 @@ docker exec -it sentry-web bash
 sentry createuser --superuser
 ```
 
-## Install Telegram Plugn
+## Install Telegram Plugin
 ```
 docker exec -it sentry-web bash
 ```
