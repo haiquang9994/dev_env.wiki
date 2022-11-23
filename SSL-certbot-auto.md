@@ -27,3 +27,8 @@ certbot certonly --nginx --cert-name hipingu.com -d hipingu.com,www.hipingu.com
 ```
 certbot certonly --manual --cert-name allsubdomain -d *.hipingu.com
 ```
+
+# Cert with TXT
+```
+certbot -d example.com --manual --preferred-challenges dns certonly
+```
