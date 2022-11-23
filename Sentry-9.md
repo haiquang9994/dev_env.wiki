@@ -1,3 +1,6 @@
+This guide follow [https://lcx.wien/blog/self-hosted-sentry-9/](https://lcx.wien/blog/self-hosted-sentry-9/)
+
+
 ## Clone Sentry
 
 ```
