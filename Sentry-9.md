@@ -149,3 +149,38 @@ pip install sentry-telegram
 ```
 docker restart sentry-web
 ```
+
+## Tunnel for browser
+```php
+<?php
+
+use GuzzleHttp\Client;
+
+require dirname(__DIR__) . '/vendor/autoload.php';
+
+header("Access-Control-Allow-Origin: *");
+
+$envelope = file_get_contents('php://input');
+$pieces = explode("\n", $envelope);
+$header = @json_decode($pieces[0], true);
+$content = @json_decode($pieces[2], true);
+
+if (isset($header["dsn"]) && isset($content['exception'])) {
+    $dsn = parse_url($header["dsn"]);
+    $sentry_key = $dsn['user'] ?? '';
+    $host = $dsn['host'] ?? '';
+    $project_id = intval(trim($dsn["path"], "/"));
+    $url = "https://$host/api/$project_id/store/?sentry_key=$sentry_key&sentry_version=7";
+    try {
+        $client = new Client();
+        $response = $client->post($url, [
+            'headers' => [
+                "Content-Type" => "application/json",
+            ],
+            'body' => $pieces[2],
+        ]);
+        echo $response->getBody()->getContents();
+    } catch (Exception $e) {
+    }
+}
+```
