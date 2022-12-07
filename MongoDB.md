@@ -120,4 +120,14 @@ rs.initiate()
 ?replicaSet=rs0
 ```
 
+##### Initiate replSet
 [Change hostname replSet](https://www.mongodb.com/docs/manual/tutorial/change-hostnames-in-a-replica-set/#change-hostnames-while-maintaining-replica-set-availability)
+```
+cfg = rs.conf()
+```
+```
+cfg.members[0].host = "xxx.xxx.xxx.xxx:27017"
+```
+```
+rs.reconfig(cfg)
+```
