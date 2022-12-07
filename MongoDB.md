@@ -94,14 +94,6 @@ security:
 replication:
   replSetName: rs0
 ```
-##### Initiate replSet
-```
-rs.initiate()
-```
-##### Change connection string
-```
-?replicaSet=rs0
-```
 ### BindIP to connect Cluster Replica Set
 ##### Check ip
 ```
@@ -117,6 +109,15 @@ vim /etc/mongod.conf
 net:
   port: 27017
   bindIp: 127.0.0.1,xxx.xxx.xxx.xxx
+```
+
+##### Initiate replSet
+```
+rs.initiate()
+```
+##### Change connection string
+```
+?replicaSet=rs0
 ```
 
 [Change hostname replSet](https://www.mongodb.com/docs/manual/tutorial/change-hostnames-in-a-replica-set/#change-hostnames-while-maintaining-replica-set-availability)
