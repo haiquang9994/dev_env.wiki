@@ -156,41 +156,30 @@ sudo apt install redis-server
 
 #### nodejs 18
 ##### Using Ubuntu
-```
+```bash
 curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash - &&\
 sudo apt-get install -y nodejs
 ```
 
 ##### Using Debian, as root
-````
+```bash
 curl -fsSL https://deb.nodesource.com/setup_18.x | bash - &&\
 apt-get install -y nodejs
 ```
 
 #### nodejs 16
 ##### Using Ubuntu
-```
+```bash
 curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash - &&\
 sudo apt-get install -y nodejs
 ```
 
 ##### Using Debian, as root
-````
+````bash
 curl -fsSL https://deb.nodesource.com/setup_16.x | bash - &&\
 apt-get install -y nodejs
 ```
 
-##### nodejs 14
-```bash
-# Using Ubuntu
-curl -fsSL https://deb.nodesource.com/setup_14.x | sudo -E bash -
-sudo apt-get install -y nodejs
-
-# Using Debian, as root
-curl -fsSL https://deb.nodesource.com/setup_14.x | bash -
-apt-get install -y nodejs
-
-```
 ---
 ### yarn
 ```
