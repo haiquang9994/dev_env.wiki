@@ -154,6 +154,32 @@ sudo apt install redis-server
 ---
 ### nodejs via package
 
+#### nodejs 18
+##### Using Ubuntu
+```
+curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash - &&\
+sudo apt-get install -y nodejs
+```
+
+##### Using Debian, as root
+````
+curl -fsSL https://deb.nodesource.com/setup_18.x | bash - &&\
+apt-get install -y nodejs
+```
+
+#### nodejs 16
+##### Using Ubuntu
+```
+curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash - &&\
+sudo apt-get install -y nodejs
+```
+
+##### Using Debian, as root
+````
+curl -fsSL https://deb.nodesource.com/setup_16.x | bash - &&\
+apt-get install -y nodejs
+```
+
 ##### nodejs 14
 ```bash
 # Using Ubuntu
@@ -164,24 +190,6 @@ sudo apt-get install -y nodejs
 curl -fsSL https://deb.nodesource.com/setup_14.x | bash -
 apt-get install -y nodejs
 
-```
-
-##### nodejs 13
-```
-curl -sL https://deb.nodesource.com/setup_13.x | sudo -E bash - &&
-sudo apt-get install -y nodejs
-```
-
-##### nodejs 12
-```
-curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash - &&
-sudo apt-get install -y nodejs
-```
-
-##### nodejs 10
-```
-curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash - &&
-sudo apt-get install -y nodejs
 ```
 ---
 ### yarn
