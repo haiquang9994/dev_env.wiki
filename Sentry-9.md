@@ -150,6 +150,16 @@ pip install sentry-telegram
 docker restart sentry-web
 ```
 
+## Start
+```
+docker start sentry-postgres sentry-redis sentry-cron sentry-worker sentry-web
+```
+
+## Stop
+```
+docker stop sentry-cron sentry-worker sentry-web sentry-postgres sentry-redis
+```
+
 ## Tunnel for browser
 ```php
 <?php
@@ -183,14 +193,4 @@ if (isset($header["dsn"]) && isset($content['exception'])) {
     } catch (Exception $e) {
     }
 }
-```
-
-## Start
-```
-docker start sentry-postgres sentry-redis sentry-cron sentry-worker sentry-web
-```
-
-## Stop
-```
-docker stop sentry-cron sentry-worker sentry-web sentry-postgres sentry-redis
 ```
