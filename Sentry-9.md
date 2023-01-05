@@ -189,3 +189,8 @@ if (isset($header["dsn"]) && isset($content['exception'])) {
 ```
 docker start sentry-postgres sentry-redis sentry-cron sentry-worker sentry-web
 ```
+
+## Stop
+```
+docker stop sentry-cron sentry-worker sentry-web sentry-postgres sentry-redis
+```
