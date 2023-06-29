@@ -1,5 +1,5 @@
 ### Install MongoDB
-https://linux.how2shout.com/how-to-start-using-mongodb-6-0-in-ubuntu-20-04-lts/
+https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/
 
 
 ### Create root user
