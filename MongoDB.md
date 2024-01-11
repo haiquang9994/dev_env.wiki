@@ -119,6 +119,9 @@ net:
 ```
 rs.initiate()
 ```
+SET IP -> SET KEY -> ENABLE authorization -> enable replication -> rs.initiate
+
+
 ##### Change connection string
 ```
 ?replicaSet=rs0
