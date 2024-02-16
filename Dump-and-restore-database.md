@@ -10,11 +10,15 @@ then
     echo "$(which $0) [SSH_HOST] [DB_NAME]"
 else
     time=$(date '+%Y%m%d%H%M%S');
-    if [[ "$SSH_HOST" == 'localhost' || "$SSH_HOST" == '127.0.0.1' ]]
+    if [[ "$SSH_HOST" == 'local' || "$SSH_HOST" == 'localhost' || "$SSH_HOST" == '127.0.0.1' ]]
     then
-        mysqldump --default-character-set=utf8mb4 $DB_NAME > ~/Desktop/${DB_NAME}_local_${time}.sql
+        mysqldump --default-character-set=utf8mb4 $DB_NAME | gzip -c > ~/Desktop/${DB_NAME}_local_${time}.sql.zip
+        gunzip -S .zip ~/Desktop/${DB_NAME}_local_${time}.sql.zip
+        echo Output: ~/Desktop/${DB_NAME}_local_${time}.sql
     else
-        ssh $SSH_HOST "mysqldump --default-character-set=utf8mb4 $DB_NAME" > ~/Desktop/${DB_NAME}_ssh_${time}.sql
+        ssh $SSH_HOST "mysqldump --default-character-set=utf8mb4 $DB_NAME | gzip -c" > ~/Desktop/${DB_NAME}_ssh_${time}.sql.zip
+        gunzip -S .zip ~/Desktop/${DB_NAME}_ssh_${time}.sql.zip
+        echo Output: ~/Desktop/${DB_NAME}_ssh_${time}.sql
     fi
 fi
 ```
@@ -32,7 +36,7 @@ if [[ -z "$MYSQL_PATH" || -z "$SSH_HOST" || -z "$DB_NAME" ]]
 then
     echo "$(which $0) [MYSQL_PATH] [SSH_HOST] [DB_NAME]"
 else
-    if [[ "$SSH_HOST" == 'localhost' || "$SSH_HOST" == '127.0.0.1' ]]
+    if [[ "$SSH_HOST" == 'local' || "$SSH_HOST" == 'localhost' || "$SSH_HOST" == '127.0.0.1' ]]
     then
         cat $MYSQL_PATH | mysql $DB_NAME
     else
@@ -55,7 +59,7 @@ then
     echo "$(which $0) [SSH_HOST] [DB_NAME] [USERNAME] [PASSWORD]"
 else
     time=$(date '+%Y%m%d%H%M%S');
-    if [[ "$SSH_HOST" == 'localhost' || "$SSH_HOST" == '127.0.0.1' ]]
+    if [[ "$SSH_HOST" == 'local' || "$SSH_HOST" == 'localhost' || "$SSH_HOST" == '127.0.0.1' ]]
     then
         mongodump --host=127.0.0.1:27017 --db=$DB_NAME --username=$USERNAME --password=$PASSWORD --authenticationDatabase=admin --quiet --archive="~/Desktop/${DB_NAME}_local_${time}" --gzip
         echo Output: ~/Desktop/${DB_NAME}_local_${time}
@@ -78,15 +82,25 @@ TO_NAME=$4
 USERNAME=$5
 PASSWORD=$6
 
-if [[ -z "$ARCHIVE_PATH" || -z "$SSH_HOST" || -z "$FROM_NAME" || -z "$TO_NAME" || -z "$USERNAME" || -z "$PASSWORD" ]]
+if [[ -z "$ARCHIVE_PATH" || -z "$SSH_HOST" || -z "$FROM_NAME" || -z "$TO_NAME" ]]
 then
     echo "$(which $0) [ARCHIVE_PATH] [SSH_HOST] [FROM_NAME] [TO_NAME] [USERNAME] [PASSWORD]"
 else
-    if [[ "$SSH_HOST" == 'localhost' || "$SSH_HOST" == '127.0.0.1' ]]
+    if [[ "$SSH_HOST" == 'local' || "$SSH_HOST" == 'localhost' || "$SSH_HOST" == '127.0.0.1' ]]
     then
-        cat $ARCHIVE_PATH | mongorestore --host=127.0.0.1:27017 --archive --username=$USERNAME --password=$PASSWORD --authenticationDatabase=admin --nsFrom=${FROM_NAME}.* --nsTo=${TO_NAME}.*
+        if [[ -z "$USERNAME" || -z "$PASSWORD" ]]
+        then
+            cat $ARCHIVE_PATH | mongorestore --host=127.0.0.1:27017 --archive --nsFrom=${FROM_NAME}.* --nsTo=${TO_NAME}.*
+        else
+            cat $ARCHIVE_PATH | mongorestore --host=127.0.0.1:27017 --archive --username=$USERNAME --password=$PASSWORD --authenticationDatabase=admin --nsFrom=${FROM_NAME}.* --nsTo=${TO_NAME}.*
+        fi
     else
-        cat $ARCHIVE_PATH | ssh $SSH_HOST "mongorestore --host=127.0.0.1:27017 --archive --username=$USERNAME --password=$PASSWORD --authenticationDatabase=admin --nsFrom=${FROM_NAME}.* --nsTo=${TO_NAME}.*"
+        if [[ -z "$USERNAME" || -z "$PASSWORD" ]]
+        then
+            cat $ARCHIVE_PATH | ssh $SSH_HOST "mongorestore --host=127.0.0.1:27017 --archive --nsFrom=${FROM_NAME}.* --nsTo=${TO_NAME}.*"
+        else
+            cat $ARCHIVE_PATH | ssh $SSH_HOST "mongorestore --host=127.0.0.1:27017 --archive --username=$USERNAME --password=$PASSWORD --authenticationDatabase=admin --nsFrom=${FROM_NAME}.* --nsTo=${TO_NAME}.*"
+        fi
     fi
 fi
 ```
