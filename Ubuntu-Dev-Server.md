@@ -18,7 +18,7 @@ sudo apt install php7.3-fpm php7.3-mbstring php7.3-json php7.3-xml php7.3-zip ph
 sudo apt install php7.4-fpm php7.4-mbstring php7.4-json php7.4-xml php7.4-zip php7.4-curl php7.4-mysql php7.4-gd php7.4-soap php7.4-dev php7.4-intl
 ```
 ```
-sudo apt install php7.4-fpm php7.4-mbstring php7.4-xml php7.4-zip php7.4-curl php7.4-mysql php7.4-gd php7.4-soap php7.4-dev php7.4-intl
+sudo apt install php8.1-fpm php8.1-mbstring php8.1-xml php8.1-zip php8.1-curl php8.1-mysql php8.1-gd php8.1-soap php8.1-dev php8.1-intl
 ```
 ---
 ### nginx
