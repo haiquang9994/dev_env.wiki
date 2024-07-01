@@ -52,15 +52,15 @@ sudo apt install -f mysql-client=5.7* mysql-community-server=5.7* mysql-server=5
 ##### php7.1 ::: 20160303
 ```
 sudo pecl -d php_suffix=7.1 install -f redis &&
-sudo mv /usr/lib/php/20160303/redis.so /usr/lib/php/20160303/php71redis.so &&
-echo extension=php71redis.so | sudo tee /etc/php/7.1/mods-available/redis.ini &&
+sudo mv /usr/lib/php/20160303/redis.so /usr/lib/php/20160303/redis-71.so &&
+echo extension=redis-71.so | sudo tee /etc/php/7.1/mods-available/redis.ini &&
 sudo ln -s /etc/php/7.1/mods-available/redis.ini /etc/php/7.1/cli/conf.d/20-redis.ini &&
 sudo ln -s /etc/php/7.1/mods-available/redis.ini /etc/php/7.1/fpm/conf.d/20-redis.ini
 ```
 ```
 sudo pecl -d php_suffix=7.1 install -f mongodb &&
-sudo mv /usr/lib/php/20160303/mongodb.so /usr/lib/php/20160303/php71mongodb.so &&
-echo extension=php71mongodb.so | sudo tee /etc/php/7.1/mods-available/mongodb.ini &&
+sudo mv /usr/lib/php/20160303/mongodb.so /usr/lib/php/20160303/mongodb-71.so &&
+echo extension=mongodb-71.so | sudo tee /etc/php/7.1/mods-available/mongodb.ini &&
 sudo ln -s /etc/php/7.1/mods-available/mongodb.ini /etc/php/7.1/cli/conf.d/20-mongodb.ini &&
 sudo ln -s /etc/php/7.1/mods-available/mongodb.ini /etc/php/7.1/fpm/conf.d/20-mongodb.ini &&
 ```
@@ -68,15 +68,15 @@ sudo ln -s /etc/php/7.1/mods-available/mongodb.ini /etc/php/7.1/fpm/conf.d/20-mo
 ##### php7.2 ::: 20170718
 ```
 sudo pecl -d php_suffix=7.2 install -f redis &&
-sudo mv /usr/lib/php/20170718/redis.so /usr/lib/php/20170718/php72redis.so &&
-echo extension=php72redis.so | sudo tee /etc/php/7.2/mods-available/redis.ini &&
+sudo mv /usr/lib/php/20170718/redis.so /usr/lib/php/20170718/redis-72.so &&
+echo extension=redis-72.so | sudo tee /etc/php/7.2/mods-available/redis.ini &&
 sudo ln -s /etc/php/7.2/mods-available/redis.ini /etc/php/7.2/cli/conf.d/20-redis.ini &&
 sudo ln -s /etc/php/7.2/mods-available/redis.ini /etc/php/7.2/fpm/conf.d/20-redis.ini
 ```
 ```
 sudo pecl -d php_suffix=7.2 install -f mongodb &&
-sudo mv /usr/lib/php/20170718/mongodb.so /usr/lib/php/20170718/php72mongodb.so &&
-echo extension=php72mongodb.so | sudo tee /etc/php/7.2/mods-available/mongodb.ini &&
+sudo mv /usr/lib/php/20170718/mongodb.so /usr/lib/php/20170718/mongodb-72.so &&
+echo extension=mongodb-72.so | sudo tee /etc/php/7.2/mods-available/mongodb.ini &&
 sudo ln -s /etc/php/7.2/mods-available/mongodb.ini /etc/php/7.2/cli/conf.d/20-mongodb.ini &&
 sudo ln -s /etc/php/7.2/mods-available/mongodb.ini /etc/php/7.2/fpm/conf.d/20-mongodb.ini
 ```
@@ -84,15 +84,15 @@ sudo ln -s /etc/php/7.2/mods-available/mongodb.ini /etc/php/7.2/fpm/conf.d/20-mo
 ##### php7.3 ::: 20180731
 ```
 sudo pecl -d php_suffix=7.3 install -f redis &&
-sudo mv /usr/lib/php/20180731/redis.so /usr/lib/php/20180731/php73redis.so &&
-echo extension=php73redis.so | sudo tee /etc/php/7.3/mods-available/redis.ini &&
+sudo mv /usr/lib/php/20180731/redis.so /usr/lib/php/20180731/redis-73.so &&
+echo extension=redis-73.so | sudo tee /etc/php/7.3/mods-available/redis.ini &&
 sudo ln -s /etc/php/7.3/mods-available/redis.ini /etc/php/7.3/cli/conf.d/20-redis.ini &&
 sudo ln -s /etc/php/7.3/mods-available/redis.ini /etc/php/7.3/fpm/conf.d/20-redis.ini
 ```
 ```
 sudo pecl -d php_suffix=7.3 install -f mongodb &&
-sudo mv /usr/lib/php/20180731/mongodb.so /usr/lib/php/20180731/php73mongodb.so &&
-echo extension=php73mongodb.so | sudo tee /etc/php/7.3/mods-available/mongodb.ini &&
+sudo mv /usr/lib/php/20180731/mongodb.so /usr/lib/php/20180731/mongodb-73.so &&
+echo extension=mongodb-73.so | sudo tee /etc/php/7.3/mods-available/mongodb.ini &&
 sudo ln -s /etc/php/7.3/mods-available/mongodb.ini /etc/php/7.3/cli/conf.d/20-mongodb.ini &&
 sudo ln -s /etc/php/7.3/mods-available/mongodb.ini /etc/php/7.3/fpm/conf.d/20-mongodb.ini
 ```
@@ -100,15 +100,15 @@ sudo ln -s /etc/php/7.3/mods-available/mongodb.ini /etc/php/7.3/fpm/conf.d/20-mo
 ##### php7.4 ::: 20190902
 ```
 sudo pecl -d php_suffix=7.4 install -f redis &&
-sudo mv /usr/lib/php/20190902/redis.so /usr/lib/php/20190902/php74redis.so &&
-echo extension=php74redis.so | sudo tee /etc/php/7.4/mods-available/redis.ini &&
+sudo mv /usr/lib/php/20190902/redis.so /usr/lib/php/20190902/redis-74.so &&
+echo extension=redis-74.so | sudo tee /etc/php/7.4/mods-available/redis.ini &&
 sudo ln -s /etc/php/7.4/mods-available/redis.ini /etc/php/7.4/cli/conf.d/20-redis.ini &&
 sudo ln -s /etc/php/7.4/mods-available/redis.ini /etc/php/7.4/fpm/conf.d/20-redis.ini
 ```
 ```
 sudo pecl -d php_suffix=7.4 install -f mongodb &&
-sudo mv /usr/lib/php/20190902/mongodb.so /usr/lib/php/20190902/php74mongodb.so &&
-echo extension=php74mongodb.so | sudo tee /etc/php/7.4/mods-available/mongodb.ini &&
+sudo mv /usr/lib/php/20190902/mongodb.so /usr/lib/php/20190902/mongodb-74.so &&
+echo extension=mongodb-74.so | sudo tee /etc/php/7.4/mods-available/mongodb.ini &&
 sudo ln -s /etc/php/7.4/mods-available/mongodb.ini /etc/php/7.4/cli/conf.d/20-mongodb.ini &&
 sudo ln -s /etc/php/7.4/mods-available/mongodb.ini /etc/php/7.4/fpm/conf.d/20-mongodb.ini
 ```
@@ -116,15 +116,15 @@ sudo ln -s /etc/php/7.4/mods-available/mongodb.ini /etc/php/7.4/fpm/conf.d/20-mo
 ##### php8.1 ::: 20210902
 ```
 sudo pecl -d php_suffix=8.1 install -f redis &&
-sudo mv /usr/lib/php/20210902/redis.so /usr/lib/php/20210902/php81redis.so &&
-echo extension=php81redis.so | sudo tee /etc/php/8.1/mods-available/redis.ini &&
+sudo mv /usr/lib/php/20210902/redis.so /usr/lib/php/20210902/redis-81.so &&
+echo extension=redis-81.so | sudo tee /etc/php/8.1/mods-available/redis.ini &&
 sudo ln -s /etc/php/8.1/mods-available/redis.ini /etc/php/8.1/cli/conf.d/20-redis.ini &&
 sudo ln -s /etc/php/8.1/mods-available/redis.ini /etc/php/8.1/fpm/conf.d/20-redis.ini
 ```
 ```
 sudo pecl -d php_suffix=8.1 install -f mongodb &&
-sudo mv /usr/lib/php/20210902/mongodb.so /usr/lib/php/20210902/php81mongodb.so &&
-echo extension=php81mongodb.so | sudo tee /etc/php/8.1/mods-available/mongodb.ini &&
+sudo mv /usr/lib/php/20210902/mongodb.so /usr/lib/php/20210902/mongodb-81.so &&
+echo extension=mongodb-81.so | sudo tee /etc/php/8.1/mods-available/mongodb.ini &&
 sudo ln -s /etc/php/8.1/mods-available/mongodb.ini /etc/php/8.1/cli/conf.d/20-mongodb.ini &&
 sudo ln -s /etc/php/8.1/mods-available/mongodb.ini /etc/php/8.1/fpm/conf.d/20-mongodb.ini
 ```
