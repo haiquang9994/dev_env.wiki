@@ -21,6 +21,8 @@
 ## Ubuntu
 [Ubuntu Dev Server](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-Dev-Server)
 
+[Ubuntu Server SSH Agent](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-Server-SSH-Agent)
+
 [Ubuntu bashrc bash_profile](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-bashrc---bash_profile)
 
 [Ubuntu dnsmasq with network manager](https://github.com/haiquang9994/dev_env/wiki/Ubuntu-dnsmasq-with-network-manager)
