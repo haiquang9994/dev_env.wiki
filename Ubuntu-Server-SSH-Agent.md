@@ -1,12 +1,16 @@
 ```
 SSH_ENV="$HOME/.ssh/environment"
+run_ssh_env() {
+    [ -f "${SSH_ENV}" ] && . "${SSH_ENV}" > /dev/null
+}
 start_ssh_agent() {
     echo "Initializing new SSH agent..."
-    eval "$(ssh-agent -s)" > "${SSH_ENV}"
+    ssh-agent | sed 's/^echo/#echo/' > "${SSH_ENV}"
     chmod 600 "${SSH_ENV}"
     echo "Succeeded"
 }
-if [ -z "$SSH_AUTH_SOCK" ] || [ -z "$SSH_AGENT_PID" ]; then
+run_ssh_env
+if ! ps aux | grep "${SSH_AGENT_PID}" | grep -q "[s]sh-agent"; then
     start_ssh_agent
 fi
 ```
