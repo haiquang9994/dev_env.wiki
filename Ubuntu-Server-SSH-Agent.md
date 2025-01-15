@@ -10,7 +10,7 @@ start_ssh_agent() {
     echo "Succeeded"
 }
 run_ssh_env
-if ! ps aux | grep "${SSH_AGENT_PID}" | grep -q "[s]sh-agent"; then
+if ! ps aux | grep "${SSH_AGENT_PID}" | grep "${whoami}" | grep -q "[s]sh-agent"; then
     start_ssh_agent
 fi
 ```
