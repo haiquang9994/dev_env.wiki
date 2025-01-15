@@ -6,7 +6,7 @@ start_ssh_agent() {
     chmod 600 "${SSH_ENV}"
     echo "Succeeded"
 }
-if ! ps aux | grep -q "[s]sh-agent" ; then
+if [ -z "$SSH_AUTH_SOCK" ] || [ -z "$SSH_AGENT_PID" ]; then
     start_ssh_agent
 fi
 ```
