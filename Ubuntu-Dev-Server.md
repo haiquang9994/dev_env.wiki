@@ -103,7 +103,7 @@ sudo ln -s /etc/php/7.3/mods-available/redis.ini /etc/php/7.3/cli/conf.d/20-redi
 sudo ln -s /etc/php/7.3/mods-available/redis.ini /etc/php/7.3/fpm/conf.d/20-redis.ini
 ```
 ```
-sudo pecl -d php_suffix=7.3 install -f mongodb &&
+sudo pecl -d php_suffix=7.3 install -f mongodb-1.15.3 &&
 sudo mv /usr/lib/php/20180731/mongodb.so /usr/lib/php/20180731/mongodb-73.so &&
 echo extension=mongodb-73.so | sudo tee /etc/php/7.3/mods-available/mongodb.ini &&
 sudo ln -s /etc/php/7.3/mods-available/mongodb.ini /etc/php/7.3/cli/conf.d/20-mongodb.ini &&
