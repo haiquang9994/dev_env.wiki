@@ -144,6 +144,22 @@ echo extension=mongodb-81.so | sudo tee /etc/php/8.1/mods-available/mongodb.ini 
 sudo ln -s /etc/php/8.1/mods-available/mongodb.ini /etc/php/8.1/cli/conf.d/20-mongodb.ini &&
 sudo ln -s /etc/php/8.1/mods-available/mongodb.ini /etc/php/8.1/fpm/conf.d/20-mongodb.ini
 ```
+
+##### php8.2 ::: 20220829
+```
+sudo pecl -d php_suffix=8.2 install -f redis &&
+sudo mv /usr/lib/php/20220829/redis.so /usr/lib/php/20220829/redis-82.so &&
+echo extension=redis-82.so | sudo tee /etc/php/8.2/mods-available/redis.ini &&
+sudo ln -s /etc/php/8.2/mods-available/redis.ini /etc/php/8.2/cli/conf.d/20-redis.ini &&
+sudo ln -s /etc/php/8.2/mods-available/redis.ini /etc/php/8.2/fpm/conf.d/20-redis.ini
+```
+```
+sudo pecl -d php_suffix=8.2 install -f mongodb &&
+sudo mv /usr/lib/php/20220829/mongodb.so /usr/lib/php/20220829/mongodb-82.so &&
+echo extension=mongodb-82.so | sudo tee /etc/php/8.2/mods-available/mongodb.ini &&
+sudo ln -s /etc/php/8.2/mods-available/mongodb.ini /etc/php/8.2/cli/conf.d/20-mongodb.ini &&
+sudo ln -s /etc/php/8.2/mods-available/mongodb.ini /etc/php/8.2/fpm/conf.d/20-mongodb.ini
+```
 ---
 ### php config
 thay `[ubuntu-user]` bằng username ubuntu
