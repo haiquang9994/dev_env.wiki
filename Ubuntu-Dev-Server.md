@@ -122,7 +122,7 @@ sudo ln -s /etc/php/7.4/mods-available/redis.ini /etc/php/7.4/cli/conf.d/20-redi
 sudo ln -s /etc/php/7.4/mods-available/redis.ini /etc/php/7.4/fpm/conf.d/20-redis.ini
 ```
 ```
-sudo pecl -d php_suffix=7.4 install -f mongodb &&
+sudo pecl -d php_suffix=7.4 install -f mongodb-1.20.1 &&
 sudo mv /usr/lib/php/20190902/mongodb.so /usr/lib/php/20190902/mongodb-74.so &&
 echo extension=mongodb-74.so | sudo tee /etc/php/7.4/mods-available/mongodb.ini &&
 sudo ln -s /etc/php/7.4/mods-available/mongodb.ini /etc/php/7.4/cli/conf.d/20-mongodb.ini &&
